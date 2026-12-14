@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+
+@font-face { font-family: 'Audiowide'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/audiowide.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap; src: url('/fonts/inter.woff2') format('woff2'); }
+@font-face { font-family: 'Geist Mono'; font-style: normal; font-weight: 100 900; font-display: swap; src: url('/fonts/geist-mono.woff2') format('woff2'); }
+
+@theme {
+  --font-display: 'Audiowide', 'Arial Black', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --color-canvas: #f6f6f4;
+  --color-surface: #ffffff;
+  --color-ink: #111111;
+  --color-line: #e2e2df;
+  --color-muted: #5c5c5a;
+  --color-accent: #d90429;
+  --color-accent-soft: #ff4d63;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-canvas); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+
+/* Buttons and hover states: every hover turns red, never black */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: 0 1.5rem; font-family: var(--font-mono); font-size: .8125rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; border: 1px solid var(--color-ink); color: var(--color-ink); background: transparent; transition: background-color .2s, color .2s, border-color .2s; cursor: pointer; }
+.btn:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.btn-solid { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.btn-solid:hover { background: #b80324; border-color: #b80324; }
+.btn[aria-disabled='true'] { opacity: .5; cursor: not-allowed; border-style: dashed; }
+.btn[aria-disabled='true']:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.text-link { transition: color .2s; }
+.text-link:hover { color: var(--color-accent); }
+.nav-link { position: relative; }
+.nav-link::after { content: ""; position: absolute; right: 0; bottom: 5px; left: 0; height: 2px; background: var(--color-accent); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
+.nav-link:hover::after, .nav-link:focus-visible::after { transform: scaleX(1); }
+.resume-action { position: relative; display: inline-flex; }
+.resume-notice { position: absolute; z-index: 60; top: calc(100% + 10px); right: 0; width: max-content; max-width: min(280px, calc(100vw - 2rem)); border: 1px solid var(--color-line); background: var(--color-surface); padding: .75rem 1rem; color: var(--color-ink); box-shadow: 0 8px 24px rgba(0,0,0,.10); font-family: var(--font-sans); font-size: .8125rem; line-height: 1.45; }
+.card { transition: border-color .2s, background-color .2s; }
+.card:hover { border-color: var(--color-accent); }
+.tech-card:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.tech-card img { transition: filter .2s ease; }
+.tech-card:hover img { filter: brightness(0) invert(1); } /* brand-coloured logo becomes white on red */
+.project-link:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; }
+.project-card:hover { border-color: var(--color-accent); }
+
+/* Hero emblem: animated secure cloud, red */
+.sc { width: clamp(260px, 32vw, 400px); filter: drop-shadow(0 0 24px rgba(217, 4, 41, .28)); }
+.sc-svg { width: 100%; height: auto; overflow: visible; display: block; }
+.sc-aura { transform-origin: 210px 175px; animation: scAura 4s ease-in-out infinite; }
+.sc-cloud { stroke-dasharray: 900; animation: scDraw 6s ease-in-out infinite; }
+.sc-shield { transform-origin: 212px 190px; animation: scBeat 3s ease-in-out infinite; }
+.sc-check { stroke-dasharray: 70; animation: scCheck 3s ease-in-out infinite; }
+.sc-ring { fill: none; stroke: var(--color-accent); stroke-width: 1.5; opacity: 0; transform-origin: 212px 185px; animation: scRing 3s ease-out infinite; }
+.sc-ring.r2 { animation-delay: 1.5s; }
+.sc-orbit { transform-origin: 212px 185px; animation: scOrbit 14s linear infinite; }
+.sc-orbit.rev { animation-duration: 20s; animation-direction: reverse; }
+.sc-circuit path { stroke-dasharray: 6 6; animation: scDash 1.6s linear infinite; }
+.cursor { animation: blink 1s steps(1) infinite; }
+@keyframes scAura { 50% { transform: scale(1.08); opacity: .7; } }
+@keyframes scDraw { 0% { stroke-dashoffset: 900; } 45%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -900; } }
+@keyframes scBeat { 50% { transform: scale(1.07); } }
+@keyframes scCheck { 0% { stroke-dashoffset: 70; } 40%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -70; } }
+@keyframes scRing { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(2.7); opacity: 0; } }
+@keyframes scOrbit { to { transform: rotate(360deg); } }
+@keyframes scDash { to { stroke-dashoffset: -24; } }
+@keyframes blink { 50% { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+  .sc-cloud, .sc-check { stroke-dasharray: none; }
+}
