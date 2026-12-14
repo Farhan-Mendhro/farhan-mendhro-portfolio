@@ -35,7 +35,7 @@ export default function Certifications() {
               </li>
             ))}
           </ul>
-          <ActionLink href={links.credly} className="btn w-full">View on Credly ↗</ActionLink>
+          <ActionLink href={links.credly} className="btn w-full">View AWS Educate Badges</ActionLink>
         </article>
 
         {/* PLANNED */}
@@ -44,7 +44,7 @@ export default function Certifications() {
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent">Certification roadmap · Planned, not yet earned</p>
             <h3 id="planned-heading" className="font-display text-lg uppercase sm:text-xl">Upcoming Certifications</h3>
           </header>
-          <ul className="mb-6 grid grid-cols-1 gap-2.5 md:grid-cols-2">
+          <ul className="grid grid-cols-1 gap-2.5 md:grid-cols-2">
             {plannedCertifications.map((c) => (
               <li key={c.name} className="card flex items-center gap-3 border border-line bg-surface p-3.5 font-mono text-xs">
                 <img src={`/icons/${c.icon}.svg`} alt="" width="28" height="28" loading="lazy" decoding="async" className="h-7 w-7 shrink-0 object-contain" />
@@ -52,7 +52,6 @@ export default function Certifications() {
               </li>
             ))}
           </ul>
-          <ActionLink href={links.credly} className="btn w-full">Check Credly Profile ↗</ActionLink>
         </article>
       </div>
     </Section>

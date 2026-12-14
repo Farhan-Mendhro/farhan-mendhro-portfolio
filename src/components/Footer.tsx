@@ -20,7 +20,7 @@ export default function Footer() {
           <div>
             <h2 id="contact-heading" className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-accent">Contact</h2>
             <ul>
-              {links.github && <li><ActionLink href={links.github} className={row}><img src="/icons/github.svg" alt="" width="20" height="20" className="h-5 w-5" />GitHub</ActionLink></li>}
+              {links.github && <li><ActionLink href={links.github} className={row}><img src="/icons/github.svg" alt="" width="20" height="20" className="h-5 w-5 invert" />GitHub</ActionLink></li>}
               {links.linkedin && <li><ActionLink href={links.linkedin} className={row}><svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={LINKEDIN} /></svg>LinkedIn</ActionLink></li>}
               {links.email && <li><a href={`mailto:${links.email}`} className={row}><svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1" /><path d="M3 7l9 6 9-6" /></svg>Email</a></li>}
             </ul>

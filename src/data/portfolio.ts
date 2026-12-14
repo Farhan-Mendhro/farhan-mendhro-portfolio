@@ -15,14 +15,21 @@ export const profile = {
 
 export const links = {
   github: 'https://github.com/Farhan-Mendhro',
-  linkedin: '', // e.g. 'https://www.linkedin.com/in/your-name'
-  email: '', // e.g. 'you@example.com' (just the address)
+  linkedin: 'https://www.linkedin.com/in/farhan-mendhro-418688326/',
+  email: 'farhanmendhro24@gmail.com',
   resume: '', // e.g. '/resume.pdf' after putting the file in the public/ folder
-  credly: '', // e.g. 'https://www.credly.com/users/your-name'
+  credly: 'https://www.credly.com/users/farhan-mendhro/badges/credly',
 };
 
-export const about =
-  "Hi, I'm Farhan Mendhro. I'm a DevSecOps engineer who started my journey in August 2025. I spend most of my time in hands-on labs working from the Linux CLI, setting up cloud infrastructure on AWS, writing Terraform and Ansible, running Docker containers, and practicing Kubernetes and CI/CD workflows.";
+export const about = `Self-taught DevOps engineer building my career in cloud infrastructure, automation, and CI/CD.
+
+Foundational knowledge of Linux, networking, Bash, Git, Docker, Kubernetes, and AWS, including basic EC2 infrastructure management.
+
+Hands-on project experience with Linux, Docker, Kubernetes, Ansible, and Terraform.
+
+Currently expanding my skills in GitHub Actions, Argo CD, advanced Terraform, and Python.
+
+Long-term goal: DevSecOps and Cloud Security.`;
 
 // Keep the stack factual: hands-on tools and skills currently being developed.
 export const techStackGroups = [
@@ -32,12 +39,11 @@ export const techStackGroups = [
     items: [
       { name: 'Linux', icon: 'linux' },
       { name: 'Bash', icon: 'gnubash' },
+      { name: 'Git', icon: 'git' },
       { name: 'Docker', icon: 'docker' },
       { name: 'Ansible', icon: 'ansible' },
-      { name: 'AWS EC2', icon: 'aws' },
+      { name: 'AWS', icon: 'aws' },
       { name: 'Kubernetes', icon: 'kubernetes' },
-      { name: 'Git', icon: 'git' },
-      { name: 'Terraform', icon: 'terraform' },
     ],
   },
   {
@@ -79,46 +85,46 @@ export const plannedCertifications = [
 // `status` is optional. `repoUrl` is the project's own GitHub repository.
 export const projects = [
   {
-    title: 'Synopsis',
+    title: 'DevSecOps & GitOps on Amazon EKS',
     description:
-      'Application deployment setup on AWS EKS with Jenkins CI on EC2, GitOps workflows, and automated security checks.',
-    tags: ['AWS EKS', 'Jenkins', 'GitOps', 'DevSecOps'],
-    repoUrl: '',
+      'A React, Node.js, MongoDB and Redis application deployed on Amazon EKS. Jenkins handles CI with security scanning through SonarQube, Trivy and OWASP Dependency-Check. Argo CD manages GitOps delivery, while Prometheus and Grafana provide monitoring.',
+    tags: ['AWS EKS', 'Jenkins', 'Docker', 'DevSecOps', 'Argo CD', 'Trivy', 'Prometheus', 'Grafana'],
+    repoUrl: 'https://github.com/Farhan-Mendhro/eks-devsecops-gitops-platform',
   },
   {
     title: 'Infrastructure Orchestration',
     description:
-      '5-node AWS infrastructure provisioned via Terraform and Spacelift, configured with Ansible, and monitored with Prometheus and Grafana.',
-    tags: ['Terraform', 'Spacelift', 'Ansible', 'Prometheus', 'Grafana'],
-    repoUrl: '',
+      'An infrastructure automation pipeline that provisions five AWS EC2 instances using Terraform and Spacelift, configures Docker across the nodes using Ansible, and deploys centralized Prometheus and Grafana monitoring.',
+    tags: ['AWS', 'Terraform', 'Spacelift', 'Ansible', 'Docker', 'Prometheus', 'Grafana'],
+    repoUrl: 'https://github.com/Farhan-Mendhro/infrastructure-orchestration',
   },
   {
-    title: 'Kubernetes TLS & RBAC Security',
+    title: 'Local Three-Tier Kubernetes Stack',
     description:
-      'Role-based access controls, least-privilege service accounts, and TLS ingress policies for hardened cluster workloads.',
-    tags: ['Kubernetes', 'RBAC', 'TLS'],
-    repoUrl: '',
+      'A local three-tier application deployed on Minikube using F5 NGINX Ingress, a frontend, Node.js backend and PostgreSQL. Includes HTTPS, health checks, Kubernetes configuration and persistent storage.',
+    tags: ['Kubernetes', 'Minikube', 'F5 NGINX', 'PostgreSQL', 'TLS', 'Persistent Storage'],
+    repoUrl: 'https://github.com/Farhan-Mendhro/k8s-three-tier-stack',
   },
   {
-    title: 'Docker & EC2 Automation',
+    title: 'AWS Infrastructure Automation with Ansible',
     description:
-      'Automated Docker installation, service persistence across reboots, and user permission setup on AWS EC2 using Ansible.',
-    tags: ['Docker', 'AWS EC2', 'Ansible'],
-    repoUrl: '',
+      'AWS EC2 infrastructure automation using Ansible, including provisioning Ubuntu and RHEL instances, encrypted credential management with Ansible Vault, passwordless SSH configuration, and multi-OS configuration management using loops and conditionals.',
+    tags: ['AWS', 'EC2', 'Ansible', 'Ansible Vault', 'Ubuntu', 'RHEL'],
+    repoUrl: 'https://github.com/Farhan-Mendhro/aws-infrastructure-automation-ansible',
   },
   {
-    title: 'S3 Policy as Code',
+    title: 'Kubernetes TLS & Ingress Security',
     description:
-      'Version-controlled AWS S3 bucket policies, encryption enforcement, and access rules managed as code.',
-    tags: ['AWS S3', 'Policy as Code', 'Security'],
-    repoUrl: '',
+      'A Kubernetes security lab using the F5 NGINX Ingress Controller and cert-manager for automated TLS certificate management. Includes HTTPS termination, Basic Authentication and path-based routing to backend applications.',
+    tags: ['Kubernetes', 'F5 NGINX', 'cert-manager', 'TLS', 'Basic Authentication'],
+    repoUrl: 'https://github.com/Farhan-Mendhro/k8s-tls-f5-nginx-ingress',
   },
   {
-    title: 'Expo Management Center',
+    title: 'Expo Management Center (Collaborative Project)',
     description:
-      'Containerized deployment setup and Linux environment automation for an event and expo management application.',
-    tags: ['Docker', 'Linux', 'CI/CD'],
-    repoUrl: '',
+      'A collaborative full-stack event expo management application using React, TypeScript, Node.js, Express and MongoDB. Includes Docker-based deployment and a GitHub Actions pipeline for building and publishing container images. My documented contributions include Docker Compose image-tag updates for automated image pulls.',
+    tags: ['Docker', 'Docker Compose', 'GitHub Actions', 'React', 'Node.js', 'MongoDB'],
+    repoUrl: 'https://github.com/hammadtariqdev/Expo_Management_Center',
   },
 ];
 
