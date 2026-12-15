@@ -17,7 +17,7 @@ export const links = {
   github: 'https://github.com/Farhan-Mendhro',
   linkedin: 'https://www.linkedin.com/in/farhan-mendhro-418688326/',
   email: 'farhanmendhro24@gmail.com',
-  resume: '', // e.g. '/resume.pdf' after putting the file in the public/ folder
+  resume: '/resume.pdf',
   credly: 'https://www.credly.com/users/farhan-mendhro/badges/credly',
 };
 
@@ -135,3 +135,71 @@ export const sections = [
   { id: 'projects', label: 'Projects' },
   { id: 'contact', label: 'Contact' },
 ];
+
+export const resumeDocument = {
+  name: 'FARHAN MENDHRO',
+  role: 'DEVOPS / DEVSECOPS ENGINEER',
+  contact: {
+    email: 'farhanmendhro24@gmail.com',
+    linkedinLabel: 'linkedin.com/in/farhan-mendhro-418688326',
+    linkedinUrl: 'https://www.linkedin.com/in/farhan-mendhro-418688326/',
+    githubLabel: 'github.com/Farhan-Mendhro',
+    githubUrl: 'https://github.com/Farhan-Mendhro',
+  },
+  about:
+    'Self-taught DevOps engineer with hands-on project experience building AWS infrastructure, deploying containerized applications on Kubernetes, and configuring systems with Terraform and Ansible. Project work also includes GitOps delivery with Argo CD and monitoring with Prometheus and Grafana.',
+  techStack: [
+    { label: 'Operating Systems & Networking', value: 'Linux (Ubuntu), networking fundamentals' },
+    { label: 'Scripting & Version Control', value: 'Bash, Git, Python (developing)' },
+    { label: 'Containerization & Orchestration', value: 'Docker, Docker Compose, Kubernetes' },
+    { label: 'Cloud', value: 'AWS (EC2, EKS)' },
+    { label: 'Infrastructure as Code & Configuration Management', value: 'Terraform, Ansible' },
+    { label: 'CI/CD & GitOps (Developing)', value: 'GitHub Actions, Argo CD' },
+    { label: 'Monitoring & Observability', value: 'Prometheus, Grafana' },
+  ],
+  projects: [
+    {
+      title: 'DevSecOps and GitOps Platform on Amazon EKS',
+      url: 'https://github.com/Farhan-Mendhro/eks-devsecops-gitops-platform',
+      bullet:
+        'Deployed a React frontend and Node.js backend with MongoDB and Redis on EKS; used Argo CD for GitOps delivery, added SonarQube, Trivy and OWASP Dependency-Check scans, and configured Prometheus/Grafana monitoring. Investigated MongoDB scheduling and backend readiness issues.',
+    },
+    {
+      title: 'Infrastructure Orchestration',
+      url: 'https://github.com/Farhan-Mendhro/infrastructure-orchestration',
+      bullet:
+        'Provisioned five AWS EC2 instances with Terraform and Spacelift; configured Docker and centralized Prometheus/Grafana monitoring with Ansible. Troubleshot Ansible check mode, SSH key permissions and Node Exporter configuration.',
+    },
+    {
+      title: 'Three-Tier Kubernetes Application',
+      url: 'https://github.com/Farhan-Mendhro/k8s-three-tier-stack',
+      bullet:
+        'Built and deployed a local three-tier Kubernetes stack with a frontend, Node.js backend and PostgreSQL; configured ingress routing, HTTPS, health checks and persistent storage.',
+    },
+    {
+      title: 'AWS Infrastructure Automation with Ansible',
+      url: 'https://github.com/Farhan-Mendhro/aws-infrastructure-automation-ansible',
+      bullet:
+        'Automated provisioning and configuration of Ubuntu and RHEL EC2 instances with Ansible, including passwordless SSH and encrypted credentials using Ansible Vault.',
+    },
+    {
+      title: 'Kubernetes TLS and Ingress Security',
+      url: 'https://github.com/Farhan-Mendhro/k8s-tls-f5-nginx-ingress',
+      bullet:
+        'Configured TLS certificate management, HTTPS termination, Basic Authentication and path-based routing using cert-manager and F5 NGINX Ingress.',
+    },
+    {
+      title: 'Expo Management Center (Collaborative Project)',
+      url: 'https://github.com/hammadtariqdev/Expo_Management_Center',
+      bullet:
+        'Contributed to a React, TypeScript, Node.js, Express and MongoDB application; updated Docker Compose image tags for images built and published through a GitHub Actions pipeline.',
+    },
+  ],
+  education: 'Advanced Diploma in Software Engineering | Aptech Computer Education | May 2023 - Present',
+  certifications: {
+    title: 'AWS Educate - 8 training badges',
+    linkLabel: 'View badges on Credly',
+    linkUrl: 'https://www.credly.com/users/farhan-mendhro/badges/credly',
+    details: 'Includes: Cloud 101, Compute, Storage, Networking, Databases, Security, Serverless and Cloud Ops.',
+  },
+};

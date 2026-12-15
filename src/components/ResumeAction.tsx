@@ -1,22 +1,15 @@
-import { useState } from 'react';
-import { links } from '../data/portfolio';
-import ActionLink from './ActionLink';
+import type { ReactNode } from 'react';
 
-type Props = { className?: string };
+type Props = {
+  className?: string;
+  onOpen: () => void;
+  children?: ReactNode;
+};
 
-export default function ResumeAction({ className = 'btn' }: Props) {
-  const [notice, setNotice] = useState(false);
-
-  if (links.resume) {
-    return <ActionLink href={links.resume} className={className}>Resume</ActionLink>;
-  }
-
+export default function ResumeAction({ className = 'btn', onOpen, children = 'Resume' }: Props) {
   return (
-    <span className="resume-action">
-      <button type="button" className={className} aria-expanded={notice} onClick={() => setNotice((visible) => !visible)}>
-        Resume
-      </button>
-      {notice && <span className="resume-notice" role="status">CV is being updated. Please check back soon.</span>}
-    </span>
+    <button type="button" className={className} onClick={onOpen}>
+      {children}
+    </button>
   );
 }

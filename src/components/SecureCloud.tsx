@@ -5,7 +5,7 @@ export default function SecureCloud() {
     <div className="sc">
       <svg viewBox="0 0 420 360" className="sc-svg" role="img" aria-label="Animated secure cloud with shield" width="420" height="360">
         <defs>
-          <filter id="scGlow" x="-40%" y="-40%" width="180%" height="180%">
+          <filter id="scGlow" x="-15%" y="-15%" width="130%" height="130%">
             <feGaussianBlur stdDeviation="6" result="b" />
             <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
           </filter>
